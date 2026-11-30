@@ -41,6 +41,14 @@ Your website must pass the course's checks before it can be published (see
 - If you don't have Node.js, upload your `app/` folder in the website part of
   the submit form. The form checks the rules and shows your site running.
 
+## Deploy to GitHub Pages
+
+The `.github/workflows/pages.yml` workflow checks the project and builds the
+site when changes are pushed to `main`. To enable deployment, open the
+repository's **Settings → Pages**, set the source to **GitHub Actions**, and
+push to `main`. The site will be published at
+`https://bdn007.github.io/pai-final-project/`.
+
 ## What's in here
 
 | Path | What it is |

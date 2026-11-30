@@ -23,3 +23,4 @@
 - The student chose intentional wrapping for long property names; AI added invisible line-break hints so full names wrap without reducing the text size.
 - The student noted that "Community Chest" also needed wrapping; AI added break points for those board labels.
 - The student chose a four-column results table (rank, property name, landing count, percentage); AI replaced the training chart/list and test list with matching tables.
+- The student requested a GitHub Pages Action; AI added a build/deploy workflow, the Vite project-site base path, a build script, and setup instructions.
