@@ -24,3 +24,10 @@
 - The student noted that "Community Chest" also needed wrapping; AI added break points for those board labels.
 - The student chose a four-column results table (rank, property name, landing count, percentage); AI replaced the training chart/list and test list with matching tables.
 - The student requested a GitHub Pages Action; AI added a build/deploy workflow, the Vite project-site base path, a build script, and setup instructions.
+- The student reported a VS Code YAML diagnostic; AI quoted the GitHub Actions `on` key for YAML 1.1 editor compatibility.
+- The student asked for a 60-second video narration; AI drafted a script using the training results and left the locked-test conclusion for the student to add after opening it.
+- The student approved opening the locked test set once and chose to describe the comparison as mostly consistent because the top two properties were unchanged. AI updated the video narration with the observed test results.
+- The student asked for Piper audio generation with narration text passed as command-line arguments and WAV files saved in `video/`. The student installed Piper and voice models; AI updated `piper-batch.sh` to find Piper in the user's virtual environment and generated the narration WAVs with the Ryan voice.
+- The student revised the narration into three sections. AI corrected the shell quoting in `video/narrative.txt` and regenerated one WAV for each section.
+- The student asked to highlight "orange" in orange and "red" in red in the Student prediction; AI styled both words with accessible, darker text colors.
+- The student asked to ignore the root `video/` folder in Git; AI added `/video/` to `.gitignore`.

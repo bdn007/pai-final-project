@@ -1,17 +1,19 @@
-# Your 60-second video
+# 60-second video narration
 
-If you're under 18, don't make a video.
+This draft is about 135 spoken words. Show the board during the narration and
+the test table near the end.
 
-Sixty seconds is about 140 spoken words. Here is one way to split them.
-
-| Seconds | Part | About | Your words |
-| --- | --- | --- | --- |
-| 0 to 15 | Why it's interesting | 35 words | Who would care about the answer? Open with the question before you introduce yourself. |
-| 15 to 40 | The probability highlight | 60 words | Name the model or the distribution you used, and show the one picture that explains it best. |
-| 40 to 60 | Results | 45 words | What you found, and how sure you are. If you kept a locked test set, open it here. |
-
-- While you talk, show your app, a chart or your thumbnail on screen.
-- Leave the methods for the writeup.
-- Your camera can stay off. Add captions if you can.
-- Upload an MP4, WebM or MOV (iPhone) file of 60 seconds or less, and
-  250 MB or less.
+> Which Monopoly properties are landed on most often? My first guess was
+> orange and red. I simulated 500,000 landings with two fair dice and
+> simplified Monopoly rules. A Markov model tracks the current square and
+> consecutive doubles, so it represents dependencies a fixed-probability
+> binomial model misses. I used 400,000 landings to train and held 100,000
+> back for testing.
+>
+> In training, Illinois Avenue led at 3.21%, followed by New York Avenue at
+> 3.07% and Tennessee Avenue at 2.91%. After opening the locked test set once,
+> Illinois stayed first with 3,180 landings, or 3.18%. New York stayed second
+> with 3,053, or 3.05%. Pennsylvania Railroad came third with 2,876, or 2.88%.
+> The top two stayed the same, so the results were mostly consistent. These
+> are simulated results, not real-game observations; simplified rules limit
+> what the model can tell us.

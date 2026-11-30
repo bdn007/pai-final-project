@@ -250,7 +250,9 @@ export default function App() {
       <section>
         <h2>Before the data</h2>
         <p>
-          <strong>Student prediction:</strong> The orange and red properties are landed on most often.
+          <strong>Student prediction:</strong> The{' '}
+          <span style={{color: '#c2410c', fontWeight: 700}}>orange</span> and{' '}
+          <span style={{color: '#b91c1c', fontWeight: 700}}>red</span> properties are landed on most often.
         </p>
       </section>
 
