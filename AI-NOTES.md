@@ -31,3 +31,8 @@
 - The student revised the narration into three sections. AI corrected the shell quoting in `video/narrative.txt` and regenerated one WAV for each section.
 - The student asked to highlight "orange" in orange and "red" in red in the Student prediction; AI styled both words with accessible, darker text colors.
 - The student asked to ignore the root `video/` folder in Git; AI added `/video/` to `.gitignore`.
+- The student asked that the results tables not span the full page width; AI capped both tables at 760 pixels while keeping them responsive on smaller screens.
+- The student chose to center the narrower results tables; AI centered both while keeping their captions left-aligned.
+- The student asked to narrow the "Number of landings" column and asked about numeric alignment; AI constrained that column and right-aligned rank, count, and percentage values in both tables.
+- The student asked to keep the "Number of landings" header on one line; AI widened the column and added horizontal scrolling for narrow screens.
+- The student asked for the "Rank" and "Number of landings" headers to be left-aligned; AI adjusted both tables while retaining right-aligned numeric values.

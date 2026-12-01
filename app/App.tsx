@@ -402,31 +402,40 @@ export default function App() {
 
       <section aria-labelledby="training-heading">
         <h2 id="training-heading">Training results: top 10 properties</h2>
-        <table style={{width: '100%', borderCollapse: 'collapse', textAlign: 'left'}}>
-          <caption style={{textAlign: 'left', padding: '8px 0'}}>
-            Top properties in 400,000 training landings; percentages are of all training landings.
-          </caption>
-          <thead>
-            <tr>
-              <th scope="col" style={{border: '1px solid #263449', padding: 10}}>Rank</th>
-              <th scope="col" style={{border: '1px solid #263449', padding: 10}}>Property name</th>
-              <th scope="col" style={{border: '1px solid #263449', padding: 10}}>Number of landings</th>
-              <th scope="col" style={{border: '1px solid #263449', padding: 10}}>%</th>
-            </tr>
-          </thead>
-          <tbody>
-            {trainingCounts.slice(0, 10).map(([name, count], index) => (
-              <tr key={name}>
-                <td style={{border: '1px solid #263449', padding: 10}}>{index + 1}</td>
-                <td style={{border: '1px solid #263449', padding: 10}}>{name}</td>
-                <td style={{border: '1px solid #263449', padding: 10}}>{count}</td>
-                <td style={{border: '1px solid #263449', padding: 10}}>
-                  {((count / training.length) * 100).toFixed(2)}%
-                </td>
+        <div style={{overflowX: 'auto'}}>
+          <table
+            style={{width: '100%', maxWidth: 760, margin: '0 auto', borderCollapse: 'collapse', textAlign: 'left'}}
+          >
+            <caption style={{textAlign: 'left', padding: '8px 0'}}>
+              Top properties in 400,000 training landings; percentages are of all training landings.
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col" style={{border: '1px solid #263449', padding: 10}}>Rank</th>
+                <th scope="col" style={{border: '1px solid #263449', padding: 10}}>Property name</th>
+                <th
+                  scope="col"
+                  style={{border: '1px solid #263449', padding: 10, width: 200, whiteSpace: 'nowrap'}}
+                >
+                  Number of landings
+                </th>
+                <th scope="col" style={{border: '1px solid #263449', padding: 10, textAlign: 'right'}}>%</th>
               </tr>
-            ))}
-          </tbody>
-        </table>
+            </thead>
+            <tbody>
+              {trainingCounts.slice(0, 10).map(([name, count], index) => (
+                <tr key={name}>
+                  <td style={{border: '1px solid #263449', padding: 10, textAlign: 'right'}}>{index + 1}</td>
+                  <td style={{border: '1px solid #263449', padding: 10}}>{name}</td>
+                  <td style={{border: '1px solid #263449', padding: 10, textAlign: 'right'}}>{count}</td>
+                  <td style={{border: '1px solid #263449', padding: 10, textAlign: 'right'}}>
+                    {((count / training.length) * 100).toFixed(2)}%
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
       </section>
 
       <section aria-labelledby="test-heading">
@@ -448,31 +457,40 @@ export default function App() {
               <strong>Test set opened.</strong> Here are the 10 most frequent properties in the 100,000 simulated test
               landings.
             </p>
-            <table style={{width: '100%', borderCollapse: 'collapse', textAlign: 'left'}}>
-              <caption style={{textAlign: 'left', padding: '8px 0'}}>
-                Top properties in 100,000 test landings; percentages are of all test landings.
-              </caption>
-              <thead>
-                <tr>
-                  <th scope="col" style={{border: '1px solid #263449', padding: 10}}>Rank</th>
-                  <th scope="col" style={{border: '1px solid #263449', padding: 10}}>Property name</th>
-                  <th scope="col" style={{border: '1px solid #263449', padding: 10}}>Number of landings</th>
-                  <th scope="col" style={{border: '1px solid #263449', padding: 10}}>%</th>
-                </tr>
-              </thead>
-              <tbody>
-                {testCounts.slice(0, 10).map(([name, count], index) => (
-                  <tr key={name}>
-                    <td style={{border: '1px solid #263449', padding: 10}}>{index + 1}</td>
-                    <td style={{border: '1px solid #263449', padding: 10}}>{name}</td>
-                    <td style={{border: '1px solid #263449', padding: 10}}>{count}</td>
-                    <td style={{border: '1px solid #263449', padding: 10}}>
-                      {((count / test.length) * 100).toFixed(2)}%
-                    </td>
+            <div style={{overflowX: 'auto'}}>
+              <table
+                style={{width: '100%', maxWidth: 760, margin: '0 auto', borderCollapse: 'collapse', textAlign: 'left'}}
+              >
+                <caption style={{textAlign: 'left', padding: '8px 0'}}>
+                  Top properties in 100,000 test landings; percentages are of all test landings.
+                </caption>
+                <thead>
+                  <tr>
+                    <th scope="col" style={{border: '1px solid #263449', padding: 10}}>Rank</th>
+                    <th scope="col" style={{border: '1px solid #263449', padding: 10}}>Property name</th>
+                    <th
+                      scope="col"
+                      style={{border: '1px solid #263449', padding: 10, width: 200, whiteSpace: 'nowrap'}}
+                    >
+                      Number of landings
+                    </th>
+                    <th scope="col" style={{border: '1px solid #263449', padding: 10, textAlign: 'right'}}>%</th>
                   </tr>
-                ))}
-              </tbody>
-            </table>
+                </thead>
+                <tbody>
+                  {testCounts.slice(0, 10).map(([name, count], index) => (
+                    <tr key={name}>
+                      <td style={{border: '1px solid #263449', padding: 10, textAlign: 'right'}}>{index + 1}</td>
+                      <td style={{border: '1px solid #263449', padding: 10}}>{name}</td>
+                      <td style={{border: '1px solid #263449', padding: 10, textAlign: 'right'}}>{count}</td>
+                      <td style={{border: '1px solid #263449', padding: 10, textAlign: 'right'}}>
+                        {((count / test.length) * 100).toFixed(2)}%
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
             <p>
               <strong>Score:</strong> {testScore?.toFixed(2)} log10 likelihood. Score means log10 likelihood, and higher
               is better.
